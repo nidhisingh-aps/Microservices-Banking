@@ -1,0 +1,18 @@
+<project>
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.banking</groupId>
+    <artifactId>microservice-banking</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>accounts</module>
+        <module>cards</module>
+        <module>loans</module>
+    </modules>
+
+    <properties>
+        <java.version>21</java.version>
+    </properties>
+</project>
