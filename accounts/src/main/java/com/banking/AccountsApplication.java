@@ -17,13 +17,13 @@ import org.springframework.data.jpa.repository.config.EnableJpaAuditing;
 				description = "ACCOUNTS MICROSERVICE REST API DOCUMENTATION",
 				version = "v1",
 				contact = @Contact(
-						name = "Bikesh Kumar Sharma",
-						email = "bikesh@1234",
-						url = "https://github.com/Bikesh-Sharma/"
+						name = "Nidhi Singh",
+						email = "nidhi.202001@",
+						url = "https://github.com//"
 				),
 				license = @License(
 						name = "Apache 2.0",
-						url = "https://github.com/Bikesh-Sharma/"
+						url = "https://github.com//"
 				)
 		),
 		externalDocs = @ExternalDocumentation(

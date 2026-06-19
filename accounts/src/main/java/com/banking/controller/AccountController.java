@@ -105,7 +105,8 @@ public class AccountController {
                     .body(new ResponseDto(AccountConstant.STATUS_200, AccountConstant.MESSAGE_200));
         } else {
             return ResponseEntity.status(HttpStatus.EXPECTATION_FAILED)
-                    .body(new ResponseDto(AccountConstant.MESSAGE_417_UPDATE, AccountConstant.MESSAGE_417_UPDATE));
+                    .body(new ResponseDto(AccountConstant.STATUS_417,
+                            AccountConstant.MESSAGE_417_UPDATE));
         }
     }
 
@@ -137,7 +138,8 @@ public class AccountController {
                     .body(new ResponseDto(AccountConstant.STATUS_200, AccountConstant.MESSAGE_200));
         }else {
             return ResponseEntity.status(HttpStatus.EXPECTATION_FAILED)
-                    .body(new ResponseDto(AccountConstant.MESSAGE_417_DELETE, AccountConstant.MESSAGE_417_DELETE));
+                    .body(new ResponseDto(AccountConstant.STATUS_417,
+                            AccountConstant.MESSAGE_417_DELETE));
         }
     }
 

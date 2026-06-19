@@ -1,7 +1,9 @@
 package com.banking.dto;
 
 import io.swagger.v3.oas.annotations.media.Schema;
+import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotEmpty;
+import jakarta.validation.constraints.NotNull;
 import lombok.Data;
 
 @Data
@@ -11,10 +13,10 @@ import lombok.Data;
 )
 public class AccountDto {
 
-    @NotEmpty(message = "Account number can not be null or empty")
+    @NotNull(message = "Account number can not be null")
     private Long accountNumber;
 
-    @NotEmpty(message = "AccountAddress can not be null or empty")
+    @NotBlank(message = "AccountAddress can not be null or empty")
     private String accountType;
 
     @NotEmpty(message = "Branch name can not be null or empty")

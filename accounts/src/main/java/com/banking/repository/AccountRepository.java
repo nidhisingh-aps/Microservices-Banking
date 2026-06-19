@@ -13,7 +13,7 @@ public interface AccountRepository extends JpaRepository<Accounts, Long> {
 
     Optional<Accounts> findByCustomerId(Long customerId);
 
-    @Transactional
-    @Modifying
+   // @Transactional
+    //@Modifying
     void deleteByCustomerId(Long customerId);
 }

@@ -16,7 +16,7 @@ import java.time.LocalDateTime;
 
 @MappedSuperclass
 @EntityListeners(AuditingEntityListener.class)
-@Getter @Setter@ToString
+@Getter @Setter @ToString
 public class BaseEntity {
 
     @CreatedDate
@@ -26,11 +26,12 @@ public class BaseEntity {
     @CreatedBy
     @Column(updatable = false)
     private String  createdBy;
+
     @LastModifiedDate
-    @Column(updatable = false)
+   // @Column(updatable = false)
     private LocalDateTime updatedDate;
 
     @LastModifiedBy
-    @Column(updatable = false)
+   // @Column(updatable = false)
     private String updatedBy;
 }

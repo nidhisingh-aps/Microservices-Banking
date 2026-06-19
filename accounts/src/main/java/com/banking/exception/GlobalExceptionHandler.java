@@ -69,8 +69,8 @@ public class GlobalExceptionHandler extends ResponseEntityExceptionHandler {
         return new ResponseEntity<>(errorResponseDto, HttpStatus.NOT_FOUND);
     }
 
-    @ExceptionHandler(CustomerAlReadyExistException.class)
-    public ResponseEntity<ErrorResponseDto> handleCustomerAlReadyExistException(CustomerAlReadyExistException exception,WebRequest webRequest) {
+    @ExceptionHandler(CustomerAlreadyExistsException.class)
+    public ResponseEntity<ErrorResponseDto> handleCustomerAlReadyExistsException(CustomerAlreadyExistsException exception, WebRequest webRequest) {
         log.error("Customer Al ready Exist : " + exception.getMessage(), exception);
         ErrorResponseDto errorResponseDto = new ErrorResponseDto(
                 webRequest.getDescription(false),

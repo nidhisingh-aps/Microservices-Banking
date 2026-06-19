@@ -20,4 +20,7 @@ public class CustomerMapper {
         customers.setMobile(customerDto.getMobile());
         return customers;
     }
+
+    private CustomerMapper() {
+    }
 }

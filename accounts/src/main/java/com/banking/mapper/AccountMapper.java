@@ -18,4 +18,7 @@ public class AccountMapper {
         accounts.setBranchAddress(accountDto.getBranchAddress());
         return accounts;
     }
+
+    private AccountMapper() {
+    }
 }
