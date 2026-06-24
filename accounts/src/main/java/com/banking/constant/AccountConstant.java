@@ -5,7 +5,7 @@ public final class AccountConstant {
     private AccountConstant() {
     }
     public static final String SAVING = "Saving";
-    public static final String ADDRESS = "New Delhi";
+    public static final String ADDRESS = "Noida";
     public static final String STATUS_201 = "201";
     public static final String MESSAGE_201 = "Account Created successfully";
     public static final String STATUS_200 = "200";

@@ -37,5 +37,4 @@ public class LoansApplication {
 		SpringApplication.run(LoansApplication.class, args);
 		System.out.println("LOANS APP STARTED.....");
 	}
-
 }

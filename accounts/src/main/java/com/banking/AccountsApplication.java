@@ -18,17 +18,17 @@ import org.springframework.data.jpa.repository.config.EnableJpaAuditing;
 				version = "v1",
 				contact = @Contact(
 						name = "Nidhi Singh",
-						email = "nidhi.202001@",
-						url = "https://github.com//"
+						email = "nidhi.202001@gmail.com",
+						url = "https://github.com/nidhisingh-aps"
 				),
 				license = @License(
 						name = "Apache 2.0",
-						url = "https://github.com//"
+						url = "https://github.com/nidhisingh-aps"
 				)
 		),
 		externalDocs = @ExternalDocumentation(
 				description = "Account Microservice REST API DOCUMENTATION",
-				url = "https://github.com/Bikesh-Sharma/"
+				url = "https://github.com/nidhisingh-aps"
 		)
 
 )
